@@ -1,0 +1,5 @@
+﻿### Get analytics
+GET http://localhost:5000/api/analytics
+
+### Get by phone
+GET http://localhost:5000/api/clients?phone=123456789
